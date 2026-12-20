@@ -1,91 +1,324 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <title>Nigel Sebastian</title>
-        <link rel="stylesheet" href="styles/styles_index.css">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">   
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    </head>
+<!-- Made with Claude -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nigel Sebastian portfolio</title>
+<meta name="claude:search" content="Developer portfolio styled like a code editor and terminal. Black background, orange and white Consolas text. Shows a JSON-style profile, an interactive career timeline, an architecture diagram, CI-style test output, a filterable project grid, research results and contact links. Plain HTML, CSS and JavaScript.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
 
-    <body>
-        <div class="background">
-            <video autoplay muted loop id="myVideo">
-                <source src="Media/Wacks.mp4" type="video/mp4">
-            </video>
+<nav class="nav" aria-label="Sections">
+  <div class="wrap">
+    <a class="brand" href="#top">nigel@dev:~$</a>
+    <a class="l" href="#log">Timeline</a>
+    <a class="l" href="#frontliner">Frontliner</a>
+    <a class="l" href="#projects">Projects</a>
+    <a class="l" href="#process">Agents</a>
+    <a class="l" href="#research">Research</a>
+    <a class="l" href="#stack">Stack</a>
+    <a class="l" href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <p class="dim">$ whoami</p>
+    <h1>Nigel Haim Sebastian<span class="cursor" aria-hidden="true"></span></h1>
+    <p class="sub">Full-stack engineer. Owns products end to end.</p>
+    <p class="xp" id="xp" data-since="2025-06-01">// in industry since Jun 2025</p>
+    <div class="hero-grid">
+      <div class="win">
+        <div class="win-bar"><i></i><i></i><i></i><span>profile.ts</span></div>
+        <div class="win-body"><pre class="code"><span class="k">const</span> nigel = {
+  role:   <span class="k">"Full-stack engineer"</span>,
+  school: <span class="k">"UST, BS CS (Data Science), 2025"</span>,
+  stack:  [<span class="k">"Vue"</span>, <span class="k">"FastAPI"</span>, <span class="k">"C#"</span>, <span class="k">"Azure"</span>, <span class="k">"AWS"</span>],
+  also:   <span class="k">"builds AI-assisted dev process"</span>,
+  status: <span class="k">"shipping"</span>,
+};</pre></div>
+      </div>
+      <div class="hero-r">
+        <canvas id="solid" width="440" height="320" aria-hidden="true"></canvas>
+        <div class="cta">
+          <a class="btn solid" href="#frontliner">See Frontliner</a>
+          <a class="btn" href="#contact">Contact</a>
         </div>
-        <header>
-        </header>
-        <div class="middle-content">
-            <div class="main-info">
-                <img src="Media/IMG_7544-modified.png" class="my-photo">  
-                <div class="main-name">
-                    <h1>Nigel Haim N. Sebastian</h1> 
-                    <h3>Thomasian</h3>
-                </div>
-            </div>
-            <br>
-            <div class="main-bio">
-                <h2 class="bio-head">I am Nigel</h2>
-                <p>I am a currently studying at the University of Santo Tomas for my Bachelor's degree in Computer Science major in Data Science. I always look forward to expand my knowledge in programming. Challenging myself to push the boundaries of my skills to contribute more in every situation. Applying the full potential of my abilities to help build a better system for the future.</p>
-            </div>
-            <br>
-            <div class="main-education">
-                <h2>Education</h2>
-                <h3 class="education-school">
-                    <img src="Media/UST.png" class="school-logo">University of Santo Tomas
-                </h3>
-                <p>
-                    >> BS Computer Science
-                </p>
-                <p>
-                    >> 2021-Present
-                </p>
-                
-                <h3 class="education-school">
-                    <img src="Media/PSU.png" class="school-logo">Palawan State University
-                </h3>
-                <p>
-                    >> Senior High School (Science Technology Engineering Mathematics)
-                </p>
-                <p>
-                    >> 2018-2021
-                </p>
-            </div>
-            <br>
-            <div class="my-projects">
-                <h2>My Projects</h2>
-                  <a href="https://youtu.be/iPOwzdImG5E" id="idasia_Text"><img src="Media/Idasia_BG.png" class="project_link"></a>
-                  <a href="https://drive.google.com/file/d/1N8VAFO508ogC_jjsdy4pCooTZIPKhPN9/view?usp=drive_link" id="dewey_Text"><img src="Media/Dewey.png" class="project_link"></a>
-                  <a href="https://youtu.be/haUa8NKNaXI" id="idasia_Text"><img src="Media/Network.png" class="project_link"></a>
-                  <a href="https://youtu.be/KpBmcR_JRHo" id="idasia_Text"><img src="Media/Mail.png" class="project_link"></a>
-                  <a href="https://youtu.be/mM8PqNf6jis" id="idasia_Text"><img src="Media/Wiki.png" class="project_link"></a>
-                  <a href="https://youtu.be/pDpEKLSqBRk" id="idasia_Text"><img src="Media/Commerce.png" class="project_link"></a>
-                  <a href="assets/PomoTasker.apk" id="idasia_Text"><img src="Media/Splash Page.png" alt="" class="project_link"></a>
-            </div> 
-            <br>
-            <div class="my-certifications">
-                <h2>My Certifications</h2>
-                <div id="CS50">
-                     <a href="Docs/CS50x.pdf" target="_blank"><img src="Media/CS50x.png" class="certification-image"></a>
-                     <a href="Docs/CS50W.pdf" target="_blank"><img src="Media/CS50W.png" class="certification-image"></a>
-                </div>
-                <div id="UST">
-                     <a href="Docs/JS_Workshop.pdf" target="_blank"><img src="Media/JS_Fundamentals.png" class="certification-image"></a>
-                     <a href="Docs/Navigate_Participation.pdf" target="_blank"><img src="Media/CS_SpecializationTrack.png" class="certification-image"></a>
-                </div>
-                <div id="free-code-camp-cert">
-                    <a href="https://freecodecamp.org/certification/sebastianNigel/responsive-web-design" target="_blank"><img src="Media/free-code-camp-cert.png" class="certification-image"></a>
-                </div>
-            </div>
-            <br>            
-            <div class="contact-me">
-                <h2>Contact me</h2>
-                <a href="https://github.com/nigelhaim" class="social-media-account"><p class="username"><i class="fa fa-github" id="social-media-icon"></i>nigelhaim</p></a>
-                <a href="https://www.instagram.com/nigelhaim/" class="social-media-account" ><p class="username"><i class="fa fa-instagram" id="social-media-icon"></i>nigelhaim</p></a>
-                <a href="https://www.facebook.com/NigelNSebastian/" class="social-media-account" ><p class="username"><i class="fa fa-facebook" id="social-media-icon"></i>Nigel Sebastian</p></a> 
-            </div>          
-            <div class="middle-content-bg">
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="b" id="log">
+  <div class="wrap">
+    <div class="h"><span class="p">01</span><h2>Timeline</h2><span class="dim">Click a bar</span><span class="dim swipe">· Swipe chart</span></div>
+    <div id="timeline">
+      <ul class="log">
+      <li><span class="g">*</span><span class="d">2026-11 → now</span><span class="m"><b>Sprout HR SPA migration</b><span>.NET + Vue, flag-gated, no big-bang cutover.</span></span></li>
+      <li><span class="g">*</span><span class="d">2026-06 → now</span><span class="m"><b>Frontliner</b><span class="tag">HEAD</span><span>Sole developer. Production multi-tenant SaaS.</span></span></li>
+      <li><span class="g">*</span><span class="d">2025-12 → 2026-02</span><span class="m"><b>Sail Analytics</b><span>Solo AWS CDK backend, built by hand.</span></span></li>
+      <li><span class="g">*</span><span class="d">2025-06 → 2026-06</span><span class="m"><b>POP</b><span>First job project. Payroll, RPA, shared library.</span></span></li>
+      <li><span class="g">*</span><span class="d">2021 → 2025-06</span><span class="m"><b>University of Santo Tomas</b><span>BS Computer Science, Data Science. Graduated.</span></span></li>
+    </ul>
+    </div>
+  </div>
+</section>
+
+<section class="b" id="frontliner">
+  <div class="wrap">
+    <div class="h"><span class="p">02</span><h2>Frontliner</h2><span class="dim">Sprout Field Ops · sole dev + architect</span></div>
+    <div class="tags">
+      <span class="t">Vue 3</span><span class="t">TypeScript</span><span class="t">FastAPI</span><span class="t">SQLAlchemy 2</span><span class="t">PostgreSQL</span><span class="t">Azure AKS</span><span class="t">Keycloak</span><span class="t">Playwright</span>
+    </div>
+
+    <div class="cta"><button class="btn solid" id="ctx-open" type="button" aria-haspopup="dialog">Product context</button></div>
+    <div id="ctx-src" class="ctx-src">
+      <h3 class="sub-h">// Product context</h3>
+      <p>Companies with many branches struggle to see what happens on the ground. Tasks live in chat threads, audits on paper or spreadsheets, attendance in another system. Frontliner brings tasks, issues, audits, shifts and training into one multi-tenant platform for staff, managers, admins and super admins, across about 21 product domains. It syncs attendance with Sprout HR.</p>
+      <p class="mine"><span class="or">My part:</span> the web platform, end to end. The mobile app is built by another team.</p>
+      <div class="cta">
+        <a class="btn" href="https://sprout.ph/articles/sprout-solutions-launches-frontliner-an-ai-operations-agent-for-frontline-teams/">Launch article</a>
+      </div>
+    </div>
+
+    <h3 class="sub-h">// Architecture</h3>
+    <div class="win">
+      <div class="win-bar"><i></i><i></i><i></i><span>architecture.svg</span><button class="f mini" id="arch-toggle" type="button" aria-pressed="true">Pause</button></div>
+      <div class="win-body"><div id="arch" role="img" aria-label="Architecture: Browser signs in with Keycloak and sends requests to the Ingress, which routes to the frontliner-fe SPA and the frontliner-be API. The API checks auth with Keycloak and talks to PostgreSQL, Azure Blob, AI Foundry, Sprout HR APIs and a CronJob.">
+        <p class="dim">Browser → Keycloak → Ingress → frontliner-fe, frontliner-be → PostgreSQL, Azure Blob, AI Foundry, Sprout HR APIs, CronJob</p>
+      </div></div>
+    </div>
+
+    <h3 class="sub-h">// Integrations <span class="dim hh">Hover to preview, click to open</span></h3>
+    <div class="grid">
+      <div class="card"><h4>Single sign-on</h4><ul><li>One login across companies</li></ul></div>
+      <div class="card"><h4>Sprout HR sync</h4><ul><li>Employees and attendance stay in step</li></ul></div>
+      <div class="card"><h4>Roles</h4><ul><li>Each user sees what their role needs</li></ul></div>
+    </div>
+
+    <h3 class="sub-h">// Tests</h3>
+    <div class="win">
+      <div class="win-bar"><i></i><i></i><i></i><span>CI output</span></div>
+      <div class="win-body"><ul class="ci">
+        <li><span class="ok">✓</span><span>Backend unit</span><span class="w">pytest, ~2,500 tests</span></li>
+        <li><span class="ok">✓</span><span>Backend component</span><span class="w">real PostgreSQL 16, real migrations</span></li>
+        <li><span class="ok">✓</span><span>Backend integration</span><span class="w">API routes</span></li>
+        <li><span class="ok">✓</span><span>Frontend unit + component</span><span class="w">Vitest, ~400 files</span></li>
+        <li><span class="ok">✓</span><span>End-to-end</span><span class="w">Playwright</span></li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="b" id="projects">
+  <div class="wrap">
+    <div class="h"><span class="p">03</span><h2>Projects</h2><span class="dim hh">Hover to preview, click to open</span></div>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button class="f" data-filter="all" aria-pressed="true">All</button>
+      <button class="f" data-filter="vue" aria-pressed="false">Vue</button>
+      <button class="f" data-filter="python" aria-pressed="false">Python</button>
+      <button class="f" data-filter="react" aria-pressed="false">React</button>
+      <button class="f" data-filter="dotnet" aria-pressed="false">.NET</button>
+      <button class="f" data-filter="cloud" aria-pressed="false">Cloud</button>
+      <button class="f" data-filter="ml" aria-pressed="false">ML</button>
+    </div>
+    <div class="grid">
+      <article class="card proj" data-tags="vue python cloud">
+        <h4>Frontliner</h4>
+        <div class="meta">2026 → now · Sole dev</div>
+        <p>Sole developer and architect of a multi-tenant field-operations platform for multi-branch companies. It covers tasks, audits, shifts, training and AI help, and runs in production on Azure.</p>
+        <ul class="modal-only"><li>Rebuilt the product from a legacy stack into a Vue 3 front end and a FastAPI back end.</li><li>Designed the four-level tenant hierarchy and role-based access for four roles.</li><li>Led single sign-on and an integration with Sprout HR, with two-way employee and attendance sync.</li><li>Built AI features that fall back to rule-based logic so the app keeps working.</li><li>Owned the test strategy, release pipeline and production deploys.</li></ul>
+        <div class="tags"><span class="t">Vue</span><span class="t">FastAPI</span><span class="t">Azure</span></div>
+      </article>
+      <article class="card proj" data-tags="vue python cloud">
+        <h4>POP</h4>
+        <div class="meta">2025 → 2026 · Full-stack</div>
+        <p>Full-stack engineer on Sprout's outsourced payroll platform. My first project after being hired.</p>
+        <ul class="modal-only"><li>Shipped payroll features across a Vue front end, Python services on AWS Lambda and a shared library.</li><li>Built bank disbursement file generation, billing reports and a BIR 1601-C verifier bot.</li><li>Debugged production issues by adding diagnostics, finding the root cause and cleaning up.</li><li>Learned the team's coding standards, code review and migration habits on this project.</li></ul>
+        <div class="tags"><span class="t">Vue</span><span class="t">Lambda</span><span class="t">Playwright</span></div>
+      </article>
+      <article class="card proj" data-tags="vue dotnet">
+        <h4>Sprout HR SPA</h4>
+        <div class="meta">2026 → now · Company module</div>
+        <p>Migrating Sprout HR's Company module from legacy WebForms to a Vue 3 app, behind feature flags.</p>
+        <ul class="modal-only"><li>Built the read-only company page, profile cards and create and edit company.</li><li>Gated each part behind a migration flag with a fallback to the legacy page.</li><li>Wrote requirements, test cases and QA findings alongside the code.</li></ul>
+        <div class="tags"><span class="t">ASP.NET Core</span><span class="t">Vue</span><span class="t">NUnit</span></div>
+      </article>
+      <article class="card proj" data-tags="python cloud vue">
+        <h4>Sail Analytics</h4>
+        <div class="meta">Jul 2025 → Feb 2026 · Backend</div>
+        <p>Analytics for Sprout's automation products. I built the backend of the POP analytics service and the RPA analytics API, and contributed to the dashboard.</p>
+        <ul class="modal-only"><li>POP analytics: a new AWS service built from an empty repo with CDK, containerized Lambdas and an API gateway.</li><li>RPA analytics: 11 endpoints with role checks, date-range filters and an Excel usage export.</li><li>Frontend: the RPA analytics page, plus the POP and RPA tabs of the internal dashboard.</li><li>Zero-filled daily charts and clear error and completion rate definitions.</li></ul>
+        <div class="tags"><span class="t">CDK</span><span class="t">FastAPI</span><span class="t">Lambda</span><span class="t">Chart.js</span></div>
+      </article>
+      <article class="card proj" data-tags="python react">
+        <h4>TigreTech IMS</h4>
+        <div class="meta">Jan → Apr 2024 · Contributor</div>
+        <p>Inventory system for a retail shop, built with Django REST and a React and TypeScript front end.</p>
+        <ul class="modal-only"><li>Designed and built the back-end API for products, suppliers and transactions.</li><li>Added account activation, login and a one-time-code password reset.</li><li>Built the sales dashboard: gross sales, margin, units sold and date-range filters.</li><li>Ran scheduled jobs for fast-selling rankings and daily low-stock emails.</li></ul>
+        <div class="tags"><span class="t">Django</span><span class="t">DRF</span><span class="t">React</span><span class="t">TypeScript</span><span class="t">APScheduler</span></div>
+        <p style="margin-top:10px"><a href="https://github.com/angelodelapaz/TigreTech_IMS">Repo</a></p>
+      </article>
+      <article class="card proj" data-tags="ml python">
+        <h4>CeMDISC-ViT</h4>
+        <div class="meta">Thesis · Co-author</div>
+        <p>Thesis co-authored work on detecting cerebral microbleeds in brain MRI scans, using inter-slice Vision Transformers.</p>
+        <ul class="modal-only"><li>Two stages: region proposal, then segmentation.</li><li>Evaluated on the VALDO dataset with 5-fold cross-validation.</li><li>Published on IEEE Xplore.</li></ul>
+        <div class="tags"><span class="t">ViT</span><span class="t">PyTorch</span><span class="t">MRI</span></div>
+        <p style="margin-top:10px"><a href="https://ieeexplore.ieee.org/document/11105891">IEEE Xplore</a> · <a href="https://www.researchgate.net/profile/Jessie-James-Suarez/publication/394607618_CeMDISC-ViT_Cerebral_Microbleed_Detection_using_Inter-Slice_Context_via_Vision_Transformers/links/6970fba5ac604d40d0e4c53d/CeMDISC-ViT-Cerebral-Microbleed-Detection-using-Inter-Slice-Context-via-Vision-Transformers.pdf?_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6InB1YmxpY2F0aW9uIiwicGFnZSI6InB1YmxpY2F0aW9uIn19">PDF</a></p>
+      </article>
+      <article class="card proj" data-tags="vue python">
+        <h4>PomoTasker</h4>
+        <div class="meta">Personal</div>
+        <p>A Pomodoro task app for focused work sessions, with an Android APK build.</p>
+        <ul class="modal-only"><li>Timer-based work and break sessions tied to a task list.</li><li>Packaged as an Android APK.</li></ul>
+        <div class="tags"><span class="t">Android</span></div>
+        <p style="margin-top:10px"><a href="assets/PomoTasker.apk" download>Download APK</a></p>
+      </article>
+      <article class="card proj" data-tags="python vue">
+        <h4>CS50W set</h4>
+        <div class="meta">Course</div>
+        <p>Course projects from Harvard's CS50 Web Programming course.</p>
+        <ul class="modal-only"><li>Network: a social network with posts, follows and likes.</li><li>Mail: an email client with a Django back end.</li><li>Wiki: an encyclopedia with Markdown pages.</li><li>Commerce: an auction site with bids and watchlists.</li></ul>
+        <div class="tags"><span class="t">Django</span><span class="t">JS</span></div>
+        <p style="margin-top:10px"><a href="https://youtu.be/haUa8NKNaXI">Network</a> · <a href="https://youtu.be/KpBmcR_JRHo">Mail</a> · <a href="https://youtu.be/mM8PqNf6jis">Wiki</a> · <a href="https://youtu.be/pDpEKLSqBRk">Commerce</a></p>
+      </article>
+      <article class="card proj" data-tags="python vue">
+        <h4>Idasia and Dewey</h4>
+        <div class="meta">Course</div>
+        <p>Course and demo projects for Idasia and Dewey.</p>
+        <ul class="modal-only"><li>A demo of the Idasia project.</li><li>The Dewey project file.</li></ul>
+        <div class="tags"><span class="t">Demo</span></div>
+        <p style="margin-top:10px"><a href="https://youtu.be/iPOwzdImG5E">Idasia</a> · <a href="https://drive.google.com/file/d/1N8VAFO508ogC_jjsdy4pCooTZIPKhPN9/view?usp=drive_link">Dewey</a></p>
+      </article>
+    </div>
+    <button type="button" class="up-tog" id="upcoming" aria-expanded="false" aria-controls="up-grid">$ ls ./drafts <span>[2 hidden]</span></button>
+    <div class="grid up-grid" id="up-grid" hidden>
+      <article class="card proj" data-tags="upcoming" id="techbok">
+        <h4>TechBok</h4>
+        <div class="meta">Mobile prototype</div>
+        <p class="more">Pros set their own price per job. Customers compare, hire and pay in one app.</p>
+        <div class="modal-only cs cs-body"><section class="cs-pane" data-tab="Pitch"><h5>// The idea</h5><p>Pros set their own price per job. Customers compare offers in one app and hire with confidence.</p><ul><li>Post a job with photos</li><li>Nearby pros reply with a price and a time</li><li>Compare, hire, track, pay and rate</li></ul></section><section class="cs-pane" data-tab="Problem"><h5>// Why it matters</h5><ul><li>Good tradespeople are hard to find outside word of mouth.</li><li>Quotes are unclear, and costs grow once work starts.</li><li>Skilled tech-voc grads lack steady ways to get jobs.</li></ul></section><section class="cs-pane" data-tab="Edge"><h5>// What is different</h5><ul><li>No fixed rate cards. Price is set per job.</li><li>Extra charges are itemized and need customer approval.</li><li>Built for local payments, including e-wallets and cash.</li></ul></section><section class="cs-pane" data-tab="Next"><h5>// Next steps</h5><ul><li>Pick one trade and one area to start.</li><li>Decide the fee model.</li><li>Define how pros are verified.</li></ul></section>
         </div>
-        <script src="JS/script.js"></script>
-    </body>
+        <div class="tags"><span class="t">Marketplace</span><span class="t">Mobile</span><span class="t">Local payments</span><span class="t">Trust and safety</span></div>
+      </article>
+      <article class="card proj" data-tags="upcoming" id="casesearch">
+        <h4>Case Search</h4>
+        <div class="meta">Concept · not demo ready</div>
+        <p class="more">One search bar for a small law practice. Find any case, see what is due, check conflicts.</p>
+        <div class="modal-only cs cs-body"><section class="cs-pane" data-tab="Pitch"><h5>// The idea</h5><p>One search bar for a small law practice. Find any case, see what is due and check conflicts.</p></section><section class="cs-pane" data-tab="Problem"><h5>// Why it matters</h5><ul><li>Cases live in folders, spreadsheets and chat threads.</li><li>Missed dates and slow conflict checks carry real risk.</li><li>Full practice suites are often too big for a solo lawyer.</li></ul></section><section class="cs-pane" data-tab="Edge"><h5>// What is different</h5><ul><li>One page: cases, tasks, hearings, notes and time together.</li><li>Conflict check across every name, in seconds.</li><li>Nothing is deleted. Retention is a review, not a purge.</li></ul></section><section class="cs-pane" data-tab="Next"><h5>// Next steps</h5><ul><li>Validate with a few local practitioners.</li><li>Confirm the must-have features first.</li><li>Decide on access and data handling.</li></ul></section>
+        </div>
+        <div class="tags"><span class="t">Legal tech</span><span class="t">Case management</span><span class="t">Conflict check</span><span class="t">Web</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="b" id="process">
+  <div class="wrap">
+    <div class="h"><span class="p">04</span><h2>Agents</h2><span class="dim hh2">Hover a card</span></div>
+    <div class="grid">
+      <div class="card"><h4>Daffy</h4><p>Git hygiene. Tracks repos, branches and PRs.</p></div>
+      <div class="card"><h4>Danielle</h4><p>Design parity. Prototype vs real app.</p></div>
+      <div class="card"><h4>Aiden</h4><p>Mobile impact advisor.</p></div>
+    </div>
+
+    <h3 class="sub-h">// Rules</h3>
+    <div class="win">
+      <div class="win-bar"><i></i><i></i><i></i><span>rules.md</span></div>
+      <div class="win-body"><pre class="code"><span class="c">// Spec first, code second</span>
+<span class="c">// One session = one worktree</span>
+<span class="c">// Agents never push, never touch az/kubectl, never read secrets</span>
+<span class="c">// Verify "done". Check where it committed</span>
+<span class="c">// Every incident becomes a rule or hook</span></pre></div>
+    </div>
+
+    <h3 class="sub-h">// AI co-authored commits by repo (proxy)</h3>
+    <div class="bars" id="chart-ai" role="img" aria-label="Share of commits with an AI co-author by repository, from about 16 percent on Sail Sidekick frontend to about 84 percent on Frontliner backend."></div>
+  </div>
+</section>
+
+<section class="b" id="research">
+  <div class="wrap">
+    <div class="h"><span class="p">05</span><h2>Research</h2></div>
+    <div id="res-more">
+    <p><span class="or">CeMDISC-ViT</span>: cerebral microbleed detection with inter-slice Vision Transformers. Two stages: region proposal, then segmentation. Tested on VALDO, 5-fold CV.</p>
+    </div>
+    <div class="cta"><a class="btn solid" href="https://ieeexplore.ieee.org/document/11105891">IEEE Xplore</a><a class="btn" href="https://www.researchgate.net/profile/Jessie-James-Suarez/publication/394607618_CeMDISC-ViT_Cerebral_Microbleed_Detection_using_Inter-Slice_Context_via_Vision_Transformers/links/6970fba5ac604d40d0e4c53d/CeMDISC-ViT-Cerebral-Microbleed-Detection-using-Inter-Slice-Context-via-Vision-Transformers.pdf?_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6InB1YmxpY2F0aW9uIiwicGFnZSI6InB1YmxpY2F0aW9uIn19">PDF on ResearchGate</a></div>
+    <h3 class="sub-h">// Pipeline</h3>
+    <div class="pipe-bar"><button class="btn" id="pipe-toggle" type="button">Pause</button><span class="dim" id="pipe-cap">Starting…</span></div>
+    <div id="res-pipe" role="img" aria-label="CeMDISC-ViT pipeline: preprocessing, inter-slice region proposal Vision Transformer, region processor, inter-slice microbleed Vision Transformer, microbleed mask."></div>
+    <h3 class="sub-h">// Dice score (higher is better)</h3>
+    <div class="bars" id="chart-dice" role="img" aria-label="Dice score by method: perfect regions with IsM-ViT 0.773, PLbKD 0.612, nnU-Net 0.531, UNet++ 0.486, TransUNet 0.429, perfect regions with single-slice ViT 0.333, our region proposer with IsM-ViT 0.001."></div>
+    <div id="res-note"><p class="dim" style="margin-top:12px;font-size:13.5px">Best score uses perfect region proposals, with 0.08 avg false positives vs 1.3 for the best prior work. Our own proposer is the bottleneck.</p></div>
+  </div>
+</section>
+
+<section class="b" id="stack">
+  <div class="wrap">
+    <div class="h"><span class="p">06</span><h2>Stack</h2></div>
+    <div class="icons">
+      <div class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x='5' y='8' width='38' height='30' rx='3'/><path d='M5 16h38'/><circle cx='10' cy='12' r='.8'/><circle cx='14' cy='12' r='.8'/><path d='M19 24l-5 4 5 4M29 24l5 4-5 4M26 22l-4 12'/></svg><b>Frontend</b><span>Vue · React</span></div>
+      <div class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x='7' y='8' width='34' height='11' rx='2'/><rect x='7' y='29' width='34' height='11' rx='2'/><path d='M13 13.5h.01M13 34.5h.01M20 13.5h14M20 34.5h14M24 19v10'/></svg><b>Backend</b><span>FastAPI · .NET</span></div>
+      <div class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx='24' cy='11' rx='15' ry='5'/><path d='M9 11v13c0 2.8 6.7 5 15 5s15-2.2 15-5V11M9 24v13c0 2.8 6.7 5 15 5s15-2.2 15-5V24'/></svg><b>Data</b><span>PostgreSQL</span></div>
+      <div class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d='M14 35a8 8 0 0 1-1-15.9A11 11 0 0 1 34 17a9 9 0 0 1 1 18H14z'/><path d='M20 28l4-4 4 4M24 24v10'/></svg><b>Cloud</b><span>Azure · AWS</span></div>
+      <div class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d='M10 24a14 14 0 0 1 24-9.5M38 24a14 14 0 0 1-24 9.5'/><path d='M34 7v8h-8M14 41v-8h8'/></svg><b>CI/CD</b><span>GitHub Actions</span></div>
+      <div class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d='M24 5l15 6v11c0 10-6.5 17-15 21-8.500-4-15-11-15-21V11z'/><path d='M17 24l5 5 9-10'/></svg><b>Security</b><span>SSO · Access control</span></div>
+      <div class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x='12' y='12' width='24' height='24' rx='3'/><rect x='19' y='19' width='10' height='10'/><path d='M18 12V6M24 12V6M30 12V6M18 42v-6M24 42v-6M30 42v-6M12 18H6M12 24H6M12 30H6M42 18h-6M42 24h-6M42 30h-6'/></svg><b>AI</b><span>Agents · ViT</span></div>
+      <div class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 6h10M21 6v13L9 38a3 3 0 0 0 2.7 4.5h24.600A3 3 0 0 0 39 38L27 19V6"/><path d="M14 31h20"/></svg><b>Testing</b><span>Vitest · Playwright · pytest</span></div>
+      <div class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="10" r="4"/><circle cx="14" cy="38" r="4"/><circle cx="34" cy="20" r="4"/><path d="M14 14v20M34 24c0 6-8 6-18 11"/></svg><b>Process</b><span>Claude Code · AIDLC · Git</span></div>
+    </div>
+    <div class="win">
+      <div class="win-bar"><i></i><i></i><i></i><span>stack.json</span></div>
+      <div class="win-body"><pre class="code">{
+  <span class="k">"frontend"</span>: [<span class="k">"Vue 3"</span>, <span class="k">"React"</span>, <span class="k">"TypeScript"</span>, <span class="k">"Pinia"</span>, <span class="k">"TanStack Query"</span>, <span class="k">"Tailwind"</span>, <span class="k">"Vitest"</span>, <span class="k">"Playwright"</span>],
+  <span class="k">"backend"</span>:  [<span class="k">"FastAPI"</span>, <span class="k">"Django REST"</span>, <span class="k">"SQLAlchemy 2"</span>, <span class="k">"Alembic"</span>, <span class="k">"ASP.NET Core"</span>, <span class="k">"C#"</span>],
+  <span class="k">"data"</span>:     [<span class="k">"PostgreSQL"</span>, <span class="k">"multi-tenancy"</span>, <span class="k">"soft delete"</span>],
+  <span class="k">"cloud"</span>:    [<span class="k">"Azure AKS"</span>, <span class="k">"Key Vault"</span>, <span class="k">"AWS CDK"</span>, <span class="k">"Lambda"</span>, <span class="k">"Docker"</span>],
+  <span class="k">"ci"</span>:       [<span class="k">"GitHub Actions"</span>, <span class="k">"semver"</span>, <span class="k">"LaunchDarkly"</span>, <span class="k">"GlitchTip"</span>],
+  <span class="k">"auth"</span>:     [<span class="k">"SSO"</span>, <span class="k">"access control"</span>],
+  <span class="k">"ai"</span>:       [<span class="k">"AI Foundry"</span>, <span class="k">"agents"</span>, <span class="k">"hooks"</span>, <span class="k">"ViT"</span>]
+}</pre></div>
+    </div>
+    <div class="edu">
+      <div>
+        <h3 class="sub-h">// Education</h3>
+        <div class="edu-list">
+          <div class="edu-row"><b>UST</b><span>BS Computer Science, Data Science</span><em>Graduated Jun 2025</em></div>
+          <div class="edu-row"><b>Palawan State University</b><span>Senior High, STEM</span><em>2018 → 2021</em></div>
+        </div>
+      </div>
+      <div>
+        <h3 class="sub-h">// Certifications</h3>
+        <div class="tags">
+          <a class="t" href="Docs/CS50x.pdf" target="_blank" rel="noopener">CS50x</a><a class="t" href="Docs/CS50W.pdf" target="_blank" rel="noopener">CS50W</a><a class="t" href="Docs/JS_Workshop.pdf" target="_blank" rel="noopener">JS Fundamentals (UST)</a><a class="t" href="Docs/Navigate_Participation.pdf" target="_blank" rel="noopener">CS Specialization Track (UST)</a><a class="t" href="https://freecodecamp.org/certification/sebastianNigel/responsive-web-design" target="_blank" rel="noopener">Responsive Web Design</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="dim">$ ./contact</p>
+    <h2>Let's build something that ships.</h2>
+    <div class="row">
+      <a class="btn solid" href="https://github.com/nigelhaim">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/nigel-haim-sebastian-097099240/">LinkedIn</a>
+    </div>
+    <pre class="ct-log" id="ct-log" aria-hidden="true">> resolving github.com ...... ok
+> resolving linkedin.com .... ok
+> ready. say hi.</pre>
+  </div>
+</section>
+<footer><div class="wrap">© Nigel Haim N. Sebastian · figures approximate, Dec 2026<span class="sig"> · <a href="https://claude.ai" target="_blank" rel="noopener"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1C12.8 7.5 16.5 11.2 23 12C16.5 12.8 12.8 16.5 12 23C11.2 16.5 7.5 12.8 1 12C7.5 11.2 11.2 7.5 12 1Z"/></svg> made with Claude</a></span></div></footer>
+
+<script src="JS/script.js"></script>
+<div class="fade bot" aria-hidden="true"></div>
+</body>
 </html>
